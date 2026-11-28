@@ -1,0 +1,55 @@
+from app.core.database import Base
+from app.models.financial import (  # noqa: F401  (import for Alembic)
+    MonthPeriod,
+    ExpenseCategory,
+    IncomeEntry,
+    RecurringExpense,
+    FixedExpenseInstance,
+    VariableExpense,
+    IncomeType,
+    PaymentStatus,
+)
+from app.models.productivity import (  # noqa: F401
+    DailyProductivityTarget,
+    ProductivityTask,
+    ProductivityTaskOccurrence,
+    TaskClassification,
+    TaskScore,
+    TaskWeekday,
+    TaskStatus,
+    TASK_SCORE_POINTS,
+    TASK_WEEKDAY_TO_INDEX,
+    points_for_task_score,
+    total_task_points,
+)
+from app.models.weekly_report import (  # noqa: F401
+    WeeklyReport,
+    WeeklyReportMood,
+    WeeklyReportStatus,
+)
+
+__all__ = [
+    "Base",
+    "MonthPeriod",
+    "ExpenseCategory",
+    "IncomeEntry",
+    "RecurringExpense",
+    "FixedExpenseInstance",
+    "VariableExpense",
+    "IncomeType",
+    "PaymentStatus",
+    "DailyProductivityTarget",
+    "ProductivityTask",
+    "ProductivityTaskOccurrence",
+    "WeeklyReport",
+    "WeeklyReportMood",
+    "WeeklyReportStatus",
+    "TaskClassification",
+    "TaskScore",
+    "TaskWeekday",
+    "TaskStatus",
+    "TASK_SCORE_POINTS",
+    "TASK_WEEKDAY_TO_INDEX",
+    "points_for_task_score",
+    "total_task_points",
+]
